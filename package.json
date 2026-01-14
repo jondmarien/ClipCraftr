@@ -42,7 +42,7 @@
     "husky": "^9.1.0",
     "mongodb-memory-server": "^10.1.4",
     "typescript": "^5.8.3",
-    "undici": "^7.10.0",
+    "undici": "^7.18.2",
     "vitest": "^3.2.1",
     "wait-on": "^8.0.3"
   },
