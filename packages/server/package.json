@@ -25,7 +25,7 @@
     "@fastify/websocket": "^11.1.0",
     "@types/supertest": "^6.0.3",
     "dotenv": "^16.5.0",
-    "fastify": "^5.3.3",
+    "fastify": "^5.7.3",
     "fastify-plugin": "^4.5.0",
     "mongoose": "^8.15.1",
     "pino-pretty": "^10.3.1",
